@@ -1,0 +1,61 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Revenue Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>RevenuePredict</h2>
+        <a href="/">Home</a>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Company Revenue Prediction</h1>
+
+            <p>
+                Predict company revenue using Machine Learning.
+                Our Random Forest Regression model analyses
+                company characteristics to estimate revenue.
+            </p>
+
+            <a href="/prediction" class="btn">
+                Start Prediction
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="about">
+
+        <h2>About the Project</h2>
+
+        <p>
+            This application uses a Random Forest Regressor
+            trained on company-related data to predict revenue.
+            Enter the required company details to obtain
+            an estimated revenue value.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>Company Revenue Prediction System | Machine Learning Project</p>
+    </footer>
+
+</body>
+</html>
+```

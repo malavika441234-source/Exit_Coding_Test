@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>RevenuePredict</h2>
+        <a href="/">Home</a>
+    </nav>
+
+    <div class="result-container">
+
+        <h1>Prediction Result</h1>
+
+        <p class="result-text">
+            Your company's estimated revenue is:
+        </p>
+
+        <div class="prediction-box">
+
+            <h2>{{ "{:,.2f}".format(prediction) }}</h2>
+
+        </div>
+
+        <p class="note">
+            This value is an estimated prediction generated
+            using the Random Forest Regression model.
+        </p>
+
+        <a href="/prediction" class="btn">
+            Predict Again
+        </a>
+
+        <br><br>
+
+        <a href="/" class="back-link">
+            Back to Home
+        </a>
+
+    </div>
+
+    <footer>
+        <p>Company Revenue Prediction System</p>
+    </footer>
+
+</body>
+</html>

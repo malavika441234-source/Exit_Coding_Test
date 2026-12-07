@@ -1,0 +1,234 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+nav {
+    background: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Home Page */
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(135deg, #172554, #2563eb);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #facc15;
+    color: #172554;
+    padding: 13px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #eab308;
+    transform: translateY(-2px);
+}
+
+.about {
+    text-align: center;
+    padding: 55px 15%;
+}
+
+.about h2 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Prediction Form */
+
+.form-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.form-container h1 {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.form-container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 14px;
+}
+
+.input-group input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37,99,235,0.3);
+}
+
+.form-container button {
+    display: block;
+    margin: 35px auto 0;
+}
+
+/* Result Page */
+
+.result-container {
+    max-width: 650px;
+    margin: 90px auto;
+    padding: 45px 30px;
+    background: white;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.result-container h1 {
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+.result-text {
+    color: #555;
+    font-size: 18px;
+}
+
+.prediction-box {
+    background: #eff6ff;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.prediction-box h2 {
+    color: #2563eb;
+    font-size: 32px;
+    word-break: break-word;
+}
+
+.note {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.back-link {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 650px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container {
+        margin: 20px;
+        padding: 25px 18px;
+    }
+
+    .result-container {
+        margin: 40px 20px;
+    }
+
+}
